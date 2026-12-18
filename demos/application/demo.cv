@@ -1,0 +1,13 @@
+demo Application Karata
+  summary Écrans de l'application mobile : tables de poker, partie en cours et portefeuille en Ariary
+  image accueil.png
+  image table.png
+  image showdown.png
+  image portefeuille.png
+  tech Architecture
+    line Application Flutter (Dart) pour Android et le web, client d'une API HTTP
+    line Deux mises en page, téléphone et large, choisies selon la taille de la fenêtre
+    line Textes en français et en anglais, sons de jeu avec just_audio
+  tech Tests
+    line Une capture de chaque écran, dans les deux mises en page et les deux langues, générée par un test de widgets contre un faux serveur
+    line Builds APK distribués aux testeurs par Firebase App Distribution à chaque push
